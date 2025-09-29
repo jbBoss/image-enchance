@@ -1,0 +1,5 @@
+torch==2.8.0
+torchvision==0.23.0
+pillow==11.3.0
+py-real-esrgan==2.0.0
+huggingface-hub==0.23.0
